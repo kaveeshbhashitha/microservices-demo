@@ -5,7 +5,7 @@ const mongoose = require("mongoose");
 const app = express();
 const PORT = 3002;
 const MONGO_URI =
-  process.env.MONGO_URI || "mongodb+srv://kaveesh:kaveesh@cluster0.pbctn.mongodb.net/test_ms_db";
+  process.env.MONGO_URI || "mongodb+srv://abc:abc@cluster0.pbctn.mongodb.net/test_ms_db";
 
 app.use(cors());
 app.use(express.json());
